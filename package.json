@@ -1,11 +1,11 @@
 {
   "name": "eventone",
   "version": "1.0.0",
-  "description": "eventone — open-source full-stack event management platform (GSSoC project)",
+  "description": "eventone \u2014 open-source full-stack event management platform (GSSoC project)",
   "private": true,
   "scripts": {
-    "dev:backend": "cd backend && npm run dev",
-    "dev:frontend": "cd Frontendd && npm run dev",
+    "dev:backend": "node init && cd backend && npm run dev",
+    "dev:frontend": "node init && cd Frontendd && npm run dev",
     "seed": "cd backend && npm run seed",
     "install:all": "cd backend && npm install && cd ../Frontendd && npm install",
     "contributors:add": "all-contributors add",
